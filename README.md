@@ -2,9 +2,8 @@
 
 A CLI-based job queue system that manages background jobs with multiple workers, automatic retries, and a dead letter queue. Built with Node.js and SQLite.
 
-## Demo Video
 
-## 🎥 Demo Video  
+##  Demo Video  
 [![Watch the video](https://img.shields.io/badge/Watch%20Demo-Click%20Here-blue?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1C1GMrysKzbobK6VJvhxe3P3scIprhcpM/view?usp=sharing)
 
 
