@@ -4,7 +4,7 @@ A CLI-based job queue system that manages background jobs with multiple workers,
 
 ## Demo Video
 
-**[Watch Demo Video Here](YOUR_GOOGLE_DRIVE_LINK)**
+**[Watch Demo Video Here]([YOUR_GOOGLE_DRIVE_LINK](https://drive.google.com/file/d/1C1GMrysKzbobK6VJvhxe3P3scIprhcpM/view?usp=sharing))**
 
 ## Features
 
